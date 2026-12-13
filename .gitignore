@@ -27,3 +27,17 @@ venv/
 *.onnx
 *.zip
 *.sqlite*
+
+# Private environment and generated files
+.env
+.env.*
+!.env.example
+!.env.sample
+node_modules/
+.venv/
+venv/
+__pycache__/
+.cursor/
+*.pem
+*.key
+memo.txt
